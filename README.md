@@ -1,5 +1,5 @@
 # 🛡️ Cybersecurity & Blockchain Portfolio
-**Student Name:** [MERIN C XAVIER] | **Semester:** 6th Sem | **Project Theme:** Integrated Security Systems
+**Student Name:** MERIN C XAVIER | **Semester:** 6th Sem | **Project Theme:** Integrated Security Systems
 
 This repository contains a collection of advanced security projects ranging from AI-driven threat detection to decentralized proof verification.
 
